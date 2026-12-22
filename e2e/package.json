@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "jsqr": "1.4.0",
-    "mineflayer": "4.39.0",
+    "mineflayer": "4.39.1",
     "prismarine-nbt": "2.8.0"
   }
 }
